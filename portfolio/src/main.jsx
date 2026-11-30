@@ -7,11 +7,9 @@ import {
 import "./index.css";
 import Root from "./routes/root";
 import ErrorPage from "./error-page";
-import Contact from "./routes/contact";
 import Projects from "./routes/projects";
 import About from "./routes/about";
 import Index from "./routes/index";
-import Thanks from "./routes/thanks";
 import Rewrite from "./routes/rewrite";
 
 
@@ -23,20 +21,12 @@ const router = createBrowserRouter([
     children: [
       {index: true, element: <Index />},
       {
-        path: "contact",
-        element: <Contact />
-      },
-      {
         path: "projects",
         element: <Projects />
       },
       {
         path: "about",
         element: <About />
-      },
-      {
-        path: "thanks",
-        element: <Thanks />
       },
       {
         path: "rewrite",
